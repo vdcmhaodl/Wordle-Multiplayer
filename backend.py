@@ -9,10 +9,14 @@ class WordleGame:
 
     def make_guess(self, guess):
         guess = guess.upper()
+        
+        # Lỗi này thực ra client đã chặn, nhưng vẫn dịch cho chắc
         if len(guess) != len(self.secret_word):
-            raise ValueError("Guess must be the same length as the secret word.")
+            raise ValueError("Lượt đoán phải có 5 chữ cái") 
+            
+        # THAY ĐỔI Ở ĐÂY: Dịch thông báo lỗi sang tiếng Việt
         if guess not in self.word_list:
-            raise ValueError("Guess must be a valid word from the word list.")
+            raise ValueError("Từ không có trong wordlist")
         
         self.guesses.append(guess)
         feedback = self._get_feedback(guess)
@@ -40,7 +44,7 @@ class WordleGame:
         return feedback
 
     def is_game_over(self):
-        return self.attempts <= 0 or self.guesses and self.guesses[-1] == self.secret_word
+        return self.attempts <= 0 or (self.guesses and self.guesses[-1] == self.secret_word)
 
     def get_secret_word(self):
         return self.secret_word
