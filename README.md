@@ -42,11 +42,11 @@ The necessary word lists and font files are not included in this repository due 
 
 - `guess.txt`
 
-- `word.txt`
+- `words.txt`
 
 - The `assets` folder (containing `FreeSansBold.ttf`)
 
-##### 3. Place `guess.txt` and `word.txt` directly into the Wordle folder you cloned in Step 1.
+##### 3. Place `guess.txt` and `words.txt` directly into the Wordle folder you cloned in Step 1.
 
 ##### 4. Place the entire `assets` folder (with the font file inside) directly into the `Wordle` folder.
 
@@ -59,7 +59,7 @@ Wordle/
 ├── client.py
 ├── server.py
 ├── guess.txt
-├── word.txt
+├── words.txt
 ├── requirements.txt
 └── README.md
 ```
